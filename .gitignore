@@ -1,0 +1,12 @@
+# Python virtual environments
+.venv/
+
+# macOS
+.DS_Store
+
+# model data
+models/
+
+# etc.
+requirements.txt.bbb.txt
+
